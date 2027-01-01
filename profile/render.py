@@ -62,7 +62,7 @@ def render(user):
     for x, y, n, dt in days:
         left, top = 31+17*x, 163+17*y
         m = date.fromisoformat(dt).strftime('%b')
-        if m != month and x < 51 and (x > 2 or x == 0):
+        if m != month and x < 51 and (x > 0 or int(dt[-2:]) <= 10):
             add(f'<text x="{left}" y="153" font-size="15" fill="#bdcadd">{m}</text>')
             month = m
         color = '#1d2b3c' if not n else ['#9a3917','#dc571c','#ff9135','#ffce71'][min(3,int(4*(n/peak)**0.55))]
@@ -77,10 +77,10 @@ def render(user):
             route.append((x, y))
     if len(route) > 1:
         pts = route + route[-2::-1]
-        path = 'M' + ' L'.join(f'{38+17*x} {170+17*y}' for x, y in pts)
+        path = 'M' + ' L'.join(f'{17*x} {17*y-51}' for x, y in pts)
         length = sum(abs(a-c)+abs(b-d) for (a,b),(c,d) in zip(pts,pts[1:]))
         duration = max(14, round(length/7))
-        add('<g class="snake">')
+        add('<g class="snake" transform="translate(38 221)">')
         for i in reversed(range(7)):
             color = ['#fff5d6','#ffdb80','#ffb53d','#ff8827','#ff6917','#df471c','#a33c23'][i]
             add(f'<g><animateMotion path="{path}" dur="{duration}s" begin="{-duration+i*duration/length:.4f}s" repeatCount="indefinite" rotate="auto"/><rect x="-7" y="-7" width="14" height="14" rx="5" fill="{color}"/>')
@@ -92,8 +92,8 @@ def render(user):
     for i,(n, title) in enumerate([(len(active),'Active days'),(peak,'Daily peak'),(best,'Day streak')]):
         x = 28+i*306
         tier = max(k for k in (0,1,3,5,7,10,14,21,30,50,75,100,150,200,250,300,365) if k <= n)
-        label = (f'{tier}+ contributions' if i == 1 else f'{tier}+ days') if tier else 'In progress'
-        add(f'<g transform="translate({x} 349)"><rect width="292" height="100" rx="13" fill="#101925"/><circle cx="51" cy="50" r="39" fill="url(#fire)" stroke="#864320"/><use xlink:href="#cup" x="51" y="50"/><text fill="#ffefd9" x="105" y="43" font-weight="bold" font-size="21">{title}</text><text x="105" y="71" fill="#bdcadd" font-size="19" class="label">{label}</text></g>')
+        label = (('First step' if tier == 1 else f'{tier}+ in a day') if i == 1 else ('First day' if tier == 1 else f'{tier}+ days')) if tier else 'In progress'
+        add(f'<g transform="translate({x} 349)"><rect width="292" height="100" rx="13" fill="#101925"/><circle cx="51" cy="50" r="39" fill="url(#fire)" stroke="#864320"/><circle cx="51" cy="50" r="33" fill="none" stroke="#ffac50" stroke-width="2" stroke-dasharray="1 7"/><use xlink:href="#cup" x="51" y="50"/><text fill="#ffefd9" x="105" y="43" font-weight="bold" font-size="21">{title}</text><text x="105" y="71" fill="#bdcadd" font-size="19" class="label">{label}</text></g>')
     return ''.join(out) + '</svg>\n'
 
 

@@ -19,6 +19,10 @@ The best part of teaching is finding the example that makes a hard idea click. I
   <a href="https://github.com/lenagalaarachchi/EEI4369_LabTest"><img src="./profile/lab.svg" width="390" alt="EEI4369 Lab — Android login and local storage with Java and SQLite" /></a>
 </p>
 
+[![GitHub activity, animated contribution snake and personal milestone trophies](./profile/activity.svg)](https://github.com/lenagalaarachchi?tab=overview#js-contribution-activity)
+
+<sub>Updated daily from GitHub · Trophies mark personal milestones for active days, contributions in one day and consecutive days.</sub>
+
 ### Languages & tools
 
 <img src="https://skillicons.dev/icons?i=html,cpp,java,mysql,linux,androidstudio,ps,ai&amp;theme=dark&amp;perline=8" width="410" alt="HTML, C++, Java, MySQL, Linux, Android Studio, Photoshop and Illustrator" />
