@@ -1,0 +1,31 @@
+name: Refresh profile artwork
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'
+  push:
+    branches: [main]
+    paths: ['profile/render.py', '.github/workflows/profile.yml']
+permissions:
+  contents: write
+concurrency:
+  group: profile-artwork
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Render public GitHub activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 profile/render.py
+      - name: Publish only changed artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- profile/activity.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh public activity and milestones"
+          git push origin HEAD:main
