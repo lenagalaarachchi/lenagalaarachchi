@@ -1,17 +1,32 @@
 ![Lenagala Arachchi • Developer and educator](./profile/eclipse.jpg)
 
+![I teach maths. I build learning tools.](./profile/terminal.svg)
+
+<img align="right" width="42%" src="./profile/dragon.jpg" alt="A programmer and a dragon studying code under a solar eclipse" />
+
 ## ආයුබෝවන්! 👋
 
-I’m **Lenagala Arachchi**, a frontend developer and teacher from Sri Lanka. I teach Mathematics, ICT and Commerce. My favourite part of teaching is finding the one example that makes a difficult idea click.
+I’m **Lenagala Arachchi**, a frontend developer and teacher from Sri Lanka. I teach Mathematics, ICT and Commerce.
 
-I’m learning backend development so I can build a place where students can find lessons, practise at their own pace and share their work.
+The best part of teaching is finding the example that makes a hard idea click. I’m learning **backend development** so my students can practise at home and share their work with me.
 
-![A moving trace follows two cycles of a sine wave](./profile/sine.svg)
+<br clear="both" />
+
+### Selected projects
+
+<p>
+  <a href="https://github.com/lenagalaarachchi/MyClass"><img src="./profile/class.svg" width="390" alt="MyClass — student and class management for Android" /></a>
+  <a href="https://github.com/lenagalaarachchi/EEI4369_LabTest"><img src="./profile/lab.svg" width="390" alt="EEI4369 Lab — Android login and local storage with Java and SQLite" /></a>
+</p>
 
 ### Languages & tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,cpp,mysql,linux,androidstudio,ps,ai&amp;theme=dark&amp;perline=7" alt="HTML, C++, MySQL, Linux, Android Studio, Photoshop and Illustrator" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,cpp,java,mysql,linux,androidstudio,ps,ai&amp;theme=dark&amp;perline=8" width="410" alt="HTML, C++, Java, MySQL, Linux, Android Studio, Photoshop and Illustrator" />
 
-[Email me](mailto:lenagalaarachchi@gmail.com)　·　[Facebook](https://www.facebook.com/profile.php?id=61598024190312)　·　[Browse my projects](https://github.com/lenagalaarachchi?tab=repositories)
+![A moving trace follows two cycles of a sine wave](./profile/sine.svg)
+
+<p align="center">
+  <a href="mailto:lenagalaarachchi@gmail.com"><strong>Email me</strong></a>　·　
+  <a href="https://www.facebook.com/profile.php?id=61598024190312"><strong>Facebook</strong></a>　·　
+  <a href="https://github.com/lenagalaarachchi?tab=repositories"><strong>All repositories ↗</strong></a>
+</p>
