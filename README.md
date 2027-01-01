@@ -1,6 +1,6 @@
 ![Lenagala Arachchi • Developer and educator](./profile/eclipse.jpg)
 
-![Backend Development & AI](./profile/terminal.svg)
+![Backend Development & AI — a learning platform idea that sends an answer through an API to an AI model to suggest the next exercise](./profile/terminal.svg)
 
 <img align="right" width="42%" src="./profile/dragon.jpg" alt="A programmer and a dragon studying code under a solar eclipse" />
 

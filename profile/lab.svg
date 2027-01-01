@@ -1,7 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="184" viewBox="0 0 470 184" font-family="Arial, sans-serif"><defs><radialGradient id="ember"><stop stop-color="#a93909"/><stop offset="1" stop-color="#111724"/></radialGradient><linearGradient id="ink"><stop stop-color="#ffbc69"/><stop offset="1" stop-color="#ff6625"/></linearGradient></defs><rect width="100%" height="100%" rx="14" fill="#0a111c"/><circle cx="389" cy="83" r="138" fill="url(#ember)" opacity=".42"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="184" viewBox="0 0 470 184" font-family="Arial, sans-serif"><defs><radialGradient id="ember"><stop stop-color="#a93909"/><stop offset="1" stop-color="#111724"/></radialGradient><linearGradient id="ink"><stop stop-color="#ffbc69"/><stop offset="1" stop-color="#ff6625"/></linearGradient></defs><style>
+@keyframes orbit{to{transform:rotate(-360deg)}}
+@keyframes light{0%,100%{opacity:.32}50%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+.orbit{animation:orbit 14s linear infinite}
+.pulse{animation:light 3s ease-in-out infinite -1.5s}
+}</style><rect width="100%" height="100%" rx="14" fill="#0a111c"/><circle cx="389" cy="83" r="138" fill="url(#ember)" opacity=".42"/>
 <g stroke="#ffab59" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(384 87)">
-<circle r="61" opacity=".34"/><circle r="69" stroke-dasharray="1 8" opacity=".5"/>
-<ellipse rx="33" ry="13" cy="-22"/><path d="M-33 -22V22 A33 13 0 0 0 33 22V-22M-33 0 A33 13 0 0 0 33 0"/><path d="M-21 -4h4m-4 22h4" stroke-width="4"/></g>
+<circle r="61" opacity=".34"/><g class="orbit"><circle r="69" stroke="#ff9130" stroke-dasharray="52 381.54" transform="rotate(-43)"/><circle cx="69" cy="0" r="7" fill="#ff7c24" opacity=".22" stroke="none"/><circle cx="69" cy="0" r="3" fill="#ffe5ac"/></g><circle r="69" stroke-dasharray="1 8" opacity=".5"/>
+<ellipse rx="33" ry="13" cy="-22"/><path d="M-33 -22V22 A33 13 0 0 0 33 22V-22M-33 0 A33 13 0 0 0 33 0"/><path class="pulse" d="M-21 -4h4m-4 22h4" stroke-width="4"/></g>
 <text x="24" y="35" font-size="15" letter-spacing="2" font-family="monospace" fill="#ff9a49">02 / ANDROID</text>
 <text x="23" y="83" font-size="35" font-weight="bold" fill="#fff5e8">EEI4369 Lab</text>
 <text x="24" y="115" font-size="18" fill="#c3cfdf">Login and local storage</text>
