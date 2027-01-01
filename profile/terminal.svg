@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="69" viewBox="0 0 960 69" font-family="Arial, sans-serif"><defs><radialGradient id="ember"><stop stop-color="#a93909"/><stop offset="1" stop-color="#111724"/></radialGradient><linearGradient id="ink"><stop stop-color="#ffbc69"/><stop offset="1" stop-color="#ff6625"/></linearGradient></defs><rect width="100%" height="100%" rx="14" fill="#0a111c"/><style>
-.line{font: bold 27px monospace;fill:#ffebd1}
-.run{animation:type 10s infinite steps(38)}
-@keyframes type{0%{width:0}30%,85%{width:660px}98%,100%{width:0}}
+.line{font: bold 32px monospace;fill:#ffebd1}
+.run{animation:type 10s infinite steps(24)}
+@keyframes type{0%{width:0}30%,85%{width:480px}98%,100%{width:0}}
 .blink{animation:blink 1s steps(2) infinite}
 @keyframes blink{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.run,.blink{animation:none}}
 </style>
-<clipPath id="reveal"><rect class="run" width="660" height="69" x="84"/></clipPath>
+<clipPath id="reveal"><rect class="run" width="480" height="69" x="84"/></clipPath>
 <text x="27" y="43" font-size="26" font-family="monospace" fill="#ff893e">&gt;_</text>
-<g clip-path="url(#reveal)"><text x="84" y="43" class="line" textLength="605" lengthAdjust="spacingAndGlyphs">I teach maths. I build learning tools.</text><rect class="blink" x="696" y="20" width="3" height="29" fill="#ff8531"/></g>
+<g clip-path="url(#reveal)"><text x="84" y="43" class="line" textLength="461" lengthAdjust="spacingAndGlyphs">Backend Development &amp; AI</text><rect class="blink" x="550" y="20" width="3" height="29" fill="#ff8531"/></g>
 <g fill="#ff8d3c"><circle cx="866" cy="34" r="6" opacity=".35"/><circle cx="891" cy="34" r="6" opacity=".65"/><circle cx="916" cy="34" r="6"/></g></svg>

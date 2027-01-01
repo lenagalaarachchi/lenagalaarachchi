@@ -1,14 +1,14 @@
 ![Lenagala Arachchi • Developer and educator](./profile/eclipse.jpg)
 
-![I teach maths. I build learning tools.](./profile/terminal.svg)
+![Backend Development & AI](./profile/terminal.svg)
 
 <img align="right" width="42%" src="./profile/dragon.jpg" alt="A programmer and a dragon studying code under a solar eclipse" />
 
 ## ආයුබෝවන්! 👋
 
-I’m **Lenagala Arachchi**, a frontend developer and teacher from Sri Lanka. I teach Mathematics, ICT and Commerce.
+I’m **Lenagala Arachchi**, a teacher from Sri Lanka. I teach Mathematics, ICT and Commerce, and I’m focusing on **backend development and artificial intelligence**.
 
-The best part of teaching is finding the example that makes a hard idea click. I’m learning **backend development** so my students can practise at home and share their work with me.
+I want to build a learning platform where students can submit their work and track their progress. One question I’d like to explore is how AI could use a student’s mistakes to suggest what to practise next.
 
 <br clear="both" />
 
