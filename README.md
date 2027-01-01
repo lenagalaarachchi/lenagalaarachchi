@@ -10,6 +10,8 @@ I want to build a learning platform where students can submit their work and tra
 
 <br clear="both" />
 
+[![Animated developer ID for Lenagala Arachchi](./profile/id.svg)](./profile/avatar.jpg)
+
 ### Learning in public
 
 ![Backend Development & AI — a learning platform idea that sends an answer through an API to an AI model to suggest the next exercise](./profile/terminal.svg)
@@ -25,14 +27,23 @@ I want to build a learning platform where students can submit their work and tra
 
 [![GitHub activity, 12-week 3D chart, animated contribution snake and personal milestone trophies](./profile/activity.svg)](https://github.com/lenagalaarachchi?tab=overview#js-contribution-activity)
 
-<sub>Updated daily from GitHub · Trophies mark personal milestones for active days, contributions in one day and consecutive days.</sub>
+<sub>Updated daily from GitHub · Language shares reflect code bytes in active public projects, excluding forks and this profile. Trophies mark personal milestones for active days, contributions in one day and consecutive days.</sub>
 
 ### Languages & tools
 
 <img src="https://skillicons.dev/icons?i=html,cpp,java,mysql,linux,androidstudio,ps,ai&amp;theme=dark&amp;perline=8" width="410" alt="HTML, C++, Java, MySQL, Linux, Android Studio, Photoshop and Illustrator" />
 
 <details>
-<summary>Artwork · Solar eclipse</summary>
+<summary>Animation gallery · Eight studies in light and motion</summary>
+
+![DNA, digital Earth, Matrix rain, phoenix, black hole, servers, AI robot and magic circle](./profile/gallery.svg)
+
+</details>
+
+<details>
+<summary>Artwork · Solar eclipse and LA monogram</summary>
+
+<img src="./profile/avatar.jpg" width="180" alt="Gold LA monogram with phoenix wings" />
 
 ![Lenagala Arachchi • Developer and educator](./profile/eclipse.jpg)
 
