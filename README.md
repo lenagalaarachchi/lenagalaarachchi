@@ -1,6 +1,4 @@
-![Lenagala Arachchi • Developer and educator](./profile/eclipse.jpg)
-
-![Backend Development & AI — a learning platform idea that sends an answer through an API to an AI model to suggest the next exercise](./profile/terminal.svg)
+![Lenagala Arachchi — Backend and AI, framed by ember wings](./profile/wings.svg)
 
 <img align="right" width="42%" src="./profile/dragon.jpg" alt="A programmer and a dragon studying code under a solar eclipse" />
 
@@ -12,6 +10,12 @@ I want to build a learning platform where students can submit their work and tra
 
 <br clear="both" />
 
+### Learning in public
+
+![Backend Development & AI — a learning platform idea that sends an answer through an API to an AI model to suggest the next exercise](./profile/terminal.svg)
+
+![Python example that selects a topic to practise, alongside a neural network and my learning plan](./profile/learning.svg)
+
 ### Selected projects
 
 <p>
@@ -19,7 +23,7 @@ I want to build a learning platform where students can submit their work and tra
   <a href="https://github.com/lenagalaarachchi/EEI4369_LabTest"><img src="./profile/lab.svg" width="390" alt="EEI4369 Lab — Android login and local storage with Java and SQLite" /></a>
 </p>
 
-[![GitHub activity, animated contribution snake and personal milestone trophies](./profile/activity.svg)](https://github.com/lenagalaarachchi?tab=overview#js-contribution-activity)
+[![GitHub activity, 12-week 3D chart, animated contribution snake and personal milestone trophies](./profile/activity.svg)](https://github.com/lenagalaarachchi?tab=overview#js-contribution-activity)
 
 <sub>Updated daily from GitHub · Trophies mark personal milestones for active days, contributions in one day and consecutive days.</sub>
 
@@ -27,7 +31,14 @@ I want to build a learning platform where students can submit their work and tra
 
 <img src="https://skillicons.dev/icons?i=html,cpp,java,mysql,linux,androidstudio,ps,ai&amp;theme=dark&amp;perline=8" width="410" alt="HTML, C++, Java, MySQL, Linux, Android Studio, Photoshop and Illustrator" />
 
-![A moving trace follows two cycles of a sine wave](./profile/sine.svg)
+<details>
+<summary>Artwork · Solar eclipse</summary>
+
+![Lenagala Arachchi • Developer and educator](./profile/eclipse.jpg)
+
+</details>
+
+![Two dragons breathe fire beside the Lucifer sigils and the five-point star on a moving sine wave](./profile/sine.svg)
 
 <p align="center">
   <a href="mailto:lenagalaarachchi@gmail.com"><strong>Email me</strong></a>　·　
